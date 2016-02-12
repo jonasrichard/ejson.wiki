@@ -1,4 +1,4 @@
 ## ejson documentation
 
-[[Introduction|Welcome to ejson]]
-
+[[Introduction|1. Welcome to ejson]]
+[[Basic usage|2. Basic usage]]
