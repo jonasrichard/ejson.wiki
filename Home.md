@@ -8,4 +8,4 @@
 
 [[Transient, constant fiels and default value|4. Transient and constant fields, default value]]
 
-[[Pre encode and post decode|5. Pre encode and post decode]]
+[[Pre encode, post decode and generic fields|5. Pre encode and post decode]]
