@@ -17,5 +17,5 @@ The generic rule is described as type specs.
 
 -type field_rule() :: {field_type(), field_name(), field_opts()}.
 
--json({record_name, field_opt1, field_opt2}).
+-json({record_name, field_rule(), field_rule(), ...}).
 ```
